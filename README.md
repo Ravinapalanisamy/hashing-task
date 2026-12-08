@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Task: Hashing vs Encryption vs Encoding
 
 1. What I Did
@@ -31,3 +32,7 @@ Tools Used
 Conclusion
 
 I learned the differences between hashing, encryption and encoding through a practical Python demonstration.
+=======
+# hashing-task
+hashing vs encryption vs encoding
+>>>>>>> 1248ead560e61474da83c7b063d473d718bc23e7
